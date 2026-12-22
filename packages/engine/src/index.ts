@@ -91,6 +91,7 @@ export {
   SDR_RGB_TO_BT709_FILTER,
   SDR_RGB_TO_TAGGED_BT709_FILTER,
 } from "./utils/sdrCaptureColor.js";
+export { SourceFileChangedError } from "./utils/sourceFileChanged.js";
 export { beginFrameRunsOn } from "./services/beginFramePlatform.js";
 export {
   DEFAULT_VP9_CPU_USED,
@@ -372,7 +373,11 @@ export {
   videoAudioId,
 } from "./services/audioMixer.js";
 export { audioFailureDiagnostics } from "./services/audioFailureDiagnostic.js";
-export { cloneCaptureWarning, cloneCaptureWarnings } from "./services/captureWarning.js";
+export {
+  cloneCaptureWarning,
+  cloneCaptureWarnings,
+  redactCaptureWarnings,
+} from "./services/captureWarning.js";
 export { boundedPageText, retainCapturePerf } from "./services/pageTextBounds.js";
 export type {
   AudioElement,
